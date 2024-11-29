@@ -1,0 +1,22 @@
+{
+  "azureEnabled": true,
+  "awsEnabled": false,
+  "gcpEnabled": false,
+  "logLevel": "Info",
+  "azure": {
+    "account": "myobsidianstorageaccount",
+    "accessKey": "Ogls88wF90ylIHcL0PhOBefjQCUsiiaqf8hCqDdLxdzsRM5eimr6FwrxZF67lWZ/1MCG14smPs6H+ASt7nETHQ=="
+  },
+  "aws": {
+    "accessKey": "",
+    "secretKey": "",
+    "bucket": "",
+    "region": "us-east-1"
+  },
+  "gcp": {
+    "privateKey": "",
+    "clientEmail": "",
+    "bucket": ""
+  },
+  "syncIgnore": ""
+}

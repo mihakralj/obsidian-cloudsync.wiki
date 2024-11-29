@@ -1,0 +1,183 @@
+{
+  "main": {
+    "id": "f22104c72b2628db",
+    "type": "split",
+    "children": [
+      {
+        "id": "6424527e01e845a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4a5d28756d6d50e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Azure Blob Storage setup.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Azure Blob Storage setup"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8ed02adc01f6dc96",
+    "type": "split",
+    "children": [
+      {
+        "id": "99d3ed246c8dc859",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ddae711915b9f36",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "61582ae3112c25ee",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "39a67fc889778077",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9745fbaaa90226ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "e92f3eaae9ec6cb1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82da5591bda3e830",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e4dd92f8e5d45344",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "425f69dd29cd1496",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7f5c9d3db5b6c541",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "065f428c6992ead4",
+            "type": "leaf",
+            "state": {
+              "type": "cloud-sync-log-view",
+              "state": {},
+              "icon": "lines-of-text",
+              "title": "Cloud Sync Logs"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "cloudsync:Cloud Sync": false
+    }
+  },
+  "active": "4a5d28756d6d50e5",
+  "lastOpenFiles": [
+    "Home.md",
+    "Azure Blob Storage setup.md",
+    "img/Azure06.png",
+    "img/Azure05.png",
+    "img/Azure04.png",
+    "img/Azure02.png",
+    "img/Azure01.png",
+    "img"
+  ]
+}
