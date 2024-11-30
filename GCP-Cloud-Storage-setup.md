@@ -11,17 +11,17 @@
 - Select your preferred location type and region
 - Choose default storage class (Standard is recommended)
 
-![[GCP02.png]]
+![[img/GCP02.png]]
 
 ## Create Service Account Credentials
 - Go to "IAM & Admin" > "Service Accounts"
-![[GCP03.png]]
+![[img/GCP03.png]]
 - Click "Create Service Account"
-![[GCP04.png]]
+![[img/GCP04.png]]
 Note down the **email address** of created service account
 ## Configure CORS Settings
 - Open GCP Cloud Shell in top right corner:
-- ![[GCP05.png]]
+- ![[img/GCP05.png]]
 - Once Cloud Shell opens, execute:
 ```bash
 echo '[{"origin": ["*"],"method": ["GET", "PUT", "DELETE"],"responseHeader": ["*"],"maxAgeSeconds": 86400}]' > cors.json
@@ -63,10 +63,10 @@ expected response should include:
 ```
 
 ## Get your GCP Credentials
-![[GCP06.png]]
+![[img/GCP06.png]]
 
 - Create and download JSON file with private key:
-![[GCP07.png]]
+![[img/GCP07.png]]
 
 Open the downloaded JSON file. From its JSON content you'll need to extract:
 - private_key (everything, including -----BEGIN PRIVATE KEY----- and -----END PRIVATE KEY-----)
@@ -83,7 +83,7 @@ Now we are ready to configure CloudSync plugin!
 ## Configure CloudSync Settings
 - Enter your GCP credentials in CloudSync settings
 - Test the connection
-![[GCP08.png]]
+![[img/GCP08.png]]
 If setup is correct, you should see the message: **GCP connection test successful**
 
 Note: This process makes a minimal CORS permissions and separate Service Account with minimal required permissions.
