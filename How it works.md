@@ -23,39 +23,39 @@ CloudSync follows a systematic process to ensure files in Obsidian vault stay sy
    Based on the comparison, files are categorized into scenarios:
 
 1. Local file exists, no remote file
-   - File IS NOT mentioned in cache
-   - <u>Conclusion:</u> New file created locally since last sync
-   - <u>Action:</u> Upload local file to remote: `LOCAL_TO_REMOTE`
+- File IS NOT mentioned in cache
+- <u>Conclusion:</u> New file created locally since last sync
+- <u>Action:</u> Upload local file to remote: `LOCAL_TO_REMOTE`
 
 2.  Local file exists, no remote file
-   - File IS mentioned in cache
-   - <u>Conclusion:</u> File was deleted on remote since the last sync
-   - <u>Action:</u> Delete local file: `DELETE_LOCAL`
+- File IS mentioned in cache
+- <u>Conclusion:</u> File was deleted on remote since the last sync
+- <u>Action:</u> Delete local file: `DELETE_LOCAL`
 
 3.  Remote file exists, no local file
-   - File IS NOT mentioned in cache
-   - <u>Conclusion:</u> New file created on remote since the last sync
-   - <u>Action:</u> Download remote file to local: `REMOTE_TO_LOCAL`
+- File IS NOT mentioned in cache
+- <u>Conclusion:</u> New file created on remote since the last sync
+- <u>Action:</u> Download remote file to local: `REMOTE_TO_LOCAL`
 
 4. Remote file exists, no local file
-   - File IS mentioned in cache
-   - <u>Conclusion:</u> File was deleted locally since the last sync
-   - <u>Action:</u> Delete remote file: `DELETE_REMOTE`
+- File IS mentioned in cache
+- <u>Conclusion:</u> File was deleted locally since the last sync
+- <u>Action:</u> Delete remote file: `DELETE_REMOTE`
 
 5. Local file exists, remote file exists, files have different MD5 hash
-   - Cache MD5 matches **remote** MD5
-   - <u>Conclusion:</u> Local file was modified since the last sync
-   - <u>Action:</u> Upload local file to remote: `LOCAL_TO_REMOTE`
+- Cache MD5 matches **remote** MD5
+- <u>Conclusion:</u> Local file was modified since the last sync
+- <u>Action:</u> Upload local file to remote: `LOCAL_TO_REMOTE`
 
 6.  Local file exists, remote file exists, files have different MD5 hash
-   - Cache MD5 matches **local** MD5
-   - <u>Conclusion:</u> Remote file was modified since the last sync
-   - <u>Action:</u> Download remote file to local: `REMOTE_TO_LOCAL`
+- Cache MD5 matches **local** MD5
+- <u>Conclusion:</u> Remote file was modified since the last sync
+- <u>Action:</u> Download remote file to local: `REMOTE_TO_LOCAL`
   
 7. Local file exists, remote file exists, files have different MD5 hash
-   - Cache MD5 matches **neither** local nor remote MD5
-   - <u>Conclusion:</u> Both files were modified since the last sync
-   - <u>Action:</u> Merge changes from both files: `DIFF_MERGE`
+- Cache MD5 matches **neither** local nor remote MD5
+- <u>Conclusion:</u> Both files were modified since the last sync
+- <u>Action:</u> Merge changes from both files: `DIFF_MERGE`
 
 #### 5. Cache Update
    - After successful sync, the cache is updated with:
