@@ -21,7 +21,7 @@ CloudSync follows a systematic process to ensure files in Obsidian vault stay sy
 
 #### 4. Sync Scenarios
    Based on the comparison, files are categorized into scenarios:
- 
+
 1. Local file exists, no remote file
    - File IS NOT mentioned in cache
    - <u>Conclusion:</u> New file created locally since last sync
@@ -51,7 +51,7 @@ CloudSync follows a systematic process to ensure files in Obsidian vault stay sy
    - Cache MD5 matches **local** MD5
    - <u>Conclusion:</u> Remote file was modified since the last sync
    - <u>Action:</u> Download remote file to local: `REMOTE_TO_LOCAL`
-
+  
 7. Local file exists, remote file exists, files have different MD5 hash
    - Cache MD5 matches **neither** local nor remote MD5
    - <u>Conclusion:</u> Both files were modified since the last sync

@@ -1,9 +1,9 @@
 ## Sign in to AWS Management Console
    - Make sure you have an AWS account with appropriate permissions
    - You can use an existing S3 bucket (skip to [[#Configure CORS for your S3 bucket]]) or create a new S3 bucket
-![[AWS01.png]]
+![](img/AWS01.png)
   
-![[AWS02.png]]
+![](img/AWS02.png)
 ## Create an S3 bucket
    - Navigate to S3 in the AWS Console
    - Click "Create bucket"
@@ -11,9 +11,9 @@
 	   - One S3 bucket can host multiple Obsidian vaults - each in its own directory
    - Keep all default settings on the form
    - Click "Create bucket" at the bottom of the form
-![[AWS03.png]]
+![](img/AWS03.png)
   
-![[AWS04.png]]
+![](img/AWS04.png)
 ## Configure CORS for your S3 bucket
    - Select your bucket and go to the "Permissions" tab
    - Scroll down to the "Cross-origin resource sharing (CORS)" section
@@ -29,7 +29,7 @@
     }
 ]
 ```
-![[AWS05.png]]
+![](img/AWS05.png)
 
 ## Create IAM credentials for CloudSync
    - Go to IAM in the AWS Console
@@ -55,18 +55,18 @@
     ]
 }
 ```
-![[AWS06.png]]
+![](img/AWS06.png)
   
-![[AWS07.png]]
+![](img/AWS07.png)
   
-![[AWS08.png]]
+![](img/AWS08.png)
 ## Get your AWS credentials
    - After creating the IAM user, Create access key:
-![[AWS09.png]]
+![](img/AWS09.png)
    - at "Access key best practices & alternatives" choose **Other**
-![[AWS10.png]]
+![](img/AWS10.png)
   
-![[AWS11.png]]
+![](img/AWS11.png)
 
    - save the following credentials:
      - Access Key ID
@@ -76,7 +76,7 @@
 ## Configure CloudSync settings
    - Enter your AWS credentials in the CloudSync settings
    - Test the connection
-![[AWS12.png]]
+![](img/AWS12.png)
 
 If setup is correct, you should see the message: **AWS connection test successful**
 
