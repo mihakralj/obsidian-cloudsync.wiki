@@ -1,3 +1,10 @@
+ and create a Storage Account
+.
+.
+
+2. Create a storage account
+4. Setup CORS rule to allow Obsidian client to write to Azure storage
+all
 ## Sign in to Azure Portal
 - Make sure that your Azure subscription allows Azure storage
 - You can reuse an existing Storage Account (skip to next step)
@@ -7,7 +14,6 @@
 - Storage account name has to be **globally** unique
 - One storage account will host many Obsidian vaults - each one in its own blob container
 - Choose the name of storage account wisely
-- The process takes less than 60 seconds, be patient
 - Go to storage account after it is created
 ![](img/Azure02.png)
 

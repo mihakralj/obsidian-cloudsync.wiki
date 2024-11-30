@@ -1,17 +1,19 @@
 ## Sign in to AWS Management Console
    - Make sure you have an AWS account with appropriate permissions
-   - You can use an existing S3 bucket (skip to step 3) or create a new one
-[Screenshot needed: AWS Console login page]
-
+   - You can use an existing S3 bucket (skip to [[#Configure CORS for your S3 bucket]]) or create a new S3 bucket
+![[AWS01.png]]
+  
+![[AWS02.png]]
 ## Create an S3 bucket
    - Navigate to S3 in the AWS Console
    - Click "Create bucket"
    - Choose a unique bucket name (must be globally unique across all AWS)
-   - Select your preferred region
-   - Keep default settings for "Block Public Access"
-   - One S3 bucket can host multiple Obsidian vaults - each in its own directory
-[Screenshot needed: S3 bucket creation page]
-
+	   - One S3 bucket can host multiple Obsidian vaults - each in its own directory
+   - Keep all default settings on the form
+   - Click "Create bucket" at the bottom of the form
+![[AWS03.png]]
+  
+![[AWS04.png]]
 ## Configure CORS for your S3 bucket
    - Select your bucket and go to the "Permissions" tab
    - Scroll down to the "Cross-origin resource sharing (CORS)" section
@@ -27,7 +29,7 @@
     }
 ]
 ```
-[Screenshot needed: CORS configuration page]
+![[AWS05.png]]
 
 ## Create IAM credentials for CloudSync
    - Go to IAM in the AWS Console
@@ -53,20 +55,28 @@
     ]
 }
 ```
-[Screenshot needed: IAM policy configuration]
-
+![[AWS06.png]]
+  
+![[AWS07.png]]
+  
+![[AWS08.png]]
 ## Get your AWS credentials
-   - After creating the IAM user, save the following credentials:
+   - After creating the IAM user, Create access key:
+![[AWS09.png]]
+   - at "Access key best practices & alternatives" choose **Other**
+![[AWS10.png]]
+  
+![[AWS11.png]]
+
+   - save the following credentials:
      - Access Key ID
-     - Secret Access Key
-     - Bucket name
-     - Region
-[Screenshot needed: AWS credentials page]
+     - Secret Access Key (note: this is the only time you'll see Secret key)
+     - S3 Bucket name
 
 ## Configure CloudSync settings
    - Enter your AWS credentials in the CloudSync settings
    - Test the connection
-[Screenshot needed: CloudSync settings page with AWS configuration]
+![[AWS12.png]]
 
 If setup is correct, you should see the message: **AWS connection test successful**
 
